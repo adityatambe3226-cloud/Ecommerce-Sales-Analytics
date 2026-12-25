@@ -1,0 +1,19 @@
+Cleaning Activity,Result,Action Taken
+Original dataset inspection,"100,000 rows and 18 columns inspected",Inspected
+Missing value check,No missing values found,No correction required
+Duplicate row check,No duplicate rows found,No rows removed
+Repeated customer ID check,No repeated customer IDs found,No rows removed
+Repeated order ID check,No repeated order IDs found,No rows removed
+Age validation,No invalid ages found,No correction required
+Product price validation,No zero or negative prices found,No correction required
+Quantity validation,No zero or negative quantities found,No correction required
+Discount validation,All discounts within valid range,No correction required
+Final price validation,All final prices mathematically valid,No correction required
+Delivery days validation,No negative delivery days found,No correction required
+Order date conversion,Converted to datetime successfully,Data type converted
+Text standardization,Whitespace standardized,Standardized text columns
+City-state consistency,No mismatches found,No correction required
+Product subcategory consistency,No inconsistent mappings found,No correction required
+Categorical value validation,All categorical values valid,No correction required
+Outlier inspection,"1,335 outliers retained as plausible transactions",Retained; not capped or deleted
+Final dataset export,Saved and reloaded successfully,Exported cleaned CSV
